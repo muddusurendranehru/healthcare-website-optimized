@@ -1,0 +1,33 @@
+{
+  "name": "homa-healthcare-center",
+  "version": "1.0.0",
+  "description": "Dr Muddu Surendra Nehru MD - Diabetes & Obesity Specialist Hyderabad",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint src --ext .js",
+    "format": "prettier --write src/**/*.{js,css,html}"
+  },
+  "keywords": [
+    "healthcare",
+    "diabetes",
+    "obesity",
+    "hyderabad",
+    "doctor"
+  ],
+  "author": "Dr Muddu Surendra Nehru MD",
+  "license": "ISC",
+  "devDependencies": {
+    "autoprefixer": "^10.4.21",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^4.1.11",
+    "vite": "^7.0.6",
+    "eslint": "^8.0.0",
+    "prettier": "^3.0.0"
+  },
+  "dependencies": {
+    "lucide": "^0.263.1"
+  }
+}
